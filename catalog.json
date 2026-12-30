@@ -1,16 +1,145 @@
-expressive-keyboard-sounds/
-├── catalog.json
-└── packs/
-    ├── clatterbox_tactile/
-    │   ├── standard.ogg
-    │   ├── space.ogg
-    │   ├── delete.ogg
-    │   └── enter.ogg
-    ├── mechvibes_thock/
-    │   └── ...
-    ├── kenney_soft/
-    │   └── ...
-    ├── material_tap/
-    │   └── ...
-    └── aosp_stock/
-        └── ...
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "aosp_stock",
+      "name": "Android Stock",
+      "source": "AOSP",
+      "license": "Apache-2.0",
+      "attribution": "AOSP (Apache-2.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/aosp_stock/standard.ogg",
+        "space": "packs/aosp_stock/space.ogg",
+        "delete": "packs/aosp_stock/delete.ogg",
+        "enter": "packs/aosp_stock/enter.ogg"
+      }
+    },
+    {
+      "id": "kenney_soft",
+      "name": "Minimal Soft Click",
+      "source": "Kenney UI",
+      "license": "CC0 1.0",
+      "attribution": "Kenney UI Audio (CC0)",
+      "sizeKb": 17,
+      "files": {
+        "standard": "packs/kenney_soft/standard.ogg",
+        "space": "packs/kenney_soft/space.ogg",
+        "delete": "packs/kenney_soft/delete.ogg",
+        "enter": "packs/kenney_soft/enter.ogg"
+      }
+    },
+    {
+      "id": "kenney_switch",
+      "name": "Crisp UI Switch",
+      "source": "Kenney UI",
+      "license": "CC0 1.0",
+      "attribution": "Kenney UI Audio (CC0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/kenney_switch/standard.ogg",
+        "space": "packs/kenney_switch/space.ogg",
+        "delete": "packs/kenney_switch/delete.ogg",
+        "enter": "packs/kenney_switch/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_bad_schema",
+      "name": "Bad Schema",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 16,
+      "files": {
+        "standard": "packs/clatterbox_bad_schema/standard.ogg",
+        "space": "packs/clatterbox_bad_schema/space.ogg",
+        "delete": "packs/clatterbox_bad_schema/delete.ogg",
+        "enter": "packs/clatterbox_bad_schema/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_bad_too_long",
+      "name": "Bad Too Long",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 17,
+      "files": {
+        "standard": "packs/clatterbox_bad_too_long/standard.ogg",
+        "space": "packs/clatterbox_bad_too_long/space.ogg",
+        "delete": "packs/clatterbox_bad_too_long/delete.ogg",
+        "enter": "packs/clatterbox_bad_too_long/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_bad_traversal",
+      "name": "Bad Traversal",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 16,
+      "files": {
+        "standard": "packs/clatterbox_bad_traversal/standard.ogg",
+        "space": "packs/clatterbox_bad_traversal/space.ogg",
+        "delete": "packs/clatterbox_bad_traversal/delete.ogg",
+        "enter": "packs/clatterbox_bad_traversal/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_valid_full",
+      "name": "Valid Full",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 16,
+      "files": {
+        "standard": "packs/clatterbox_valid_full/standard.ogg",
+        "space": "packs/clatterbox_valid_full/space.ogg",
+        "delete": "packs/clatterbox_valid_full/delete.ogg",
+        "enter": "packs/clatterbox_valid_full/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_valid_min",
+      "name": "Valid Min",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 16,
+      "files": {
+        "standard": "packs/clatterbox_valid_min/standard.ogg",
+        "space": "packs/clatterbox_valid_min/space.ogg",
+        "delete": "packs/clatterbox_valid_min/delete.ogg",
+        "enter": "packs/clatterbox_valid_min/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_classic",
+      "name": "Classic Office",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 20,
+      "files": {
+        "standard": "packs/clatterbox_classic/standard.ogg",
+        "space": "packs/clatterbox_classic/space.ogg",
+        "delete": "packs/clatterbox_classic/delete.ogg",
+        "enter": "packs/clatterbox_classic/enter.ogg"
+      }
+    },
+    {
+      "id": "clatterbox_tactile",
+      "name": "Tactile",
+      "source": "Clatterbox",
+      "license": "CC0 1.0",
+      "attribution": "Clatterbox (CC0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/clatterbox_tactile/standard.ogg",
+        "space": "packs/clatterbox_tactile/space.ogg",
+        "delete": "packs/clatterbox_tactile/delete.ogg",
+        "enter": "packs/clatterbox_tactile/enter.ogg"
+      }
+    }
+  ]
+}

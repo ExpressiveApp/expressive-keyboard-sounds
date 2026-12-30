@@ -1,0 +1,16 @@
+expressive-keyboard-sounds/
+├── catalog.json
+└── packs/
+    ├── clatterbox_tactile/
+    │   ├── standard.ogg
+    │   ├── space.ogg
+    │   ├── delete.ogg
+    │   └── enter.ogg
+    ├── mechvibes_thock/
+    │   └── ...
+    ├── kenney_soft/
+    │   └── ...
+    ├── material_tap/
+    │   └── ...
+    └── aosp_stock/
+        └── ...

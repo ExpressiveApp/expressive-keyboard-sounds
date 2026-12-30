@@ -30,6 +30,20 @@
       }
     },
     {
+      "id": "kenney_click_alt",
+      "name": "Muted Mobile Tap",
+      "source": "Kenney UI",
+      "license": "CC0 1.0",
+      "attribution": "Kenney UI Audio (CC0)",
+      "sizeKb": 17,
+      "files": {
+        "standard": "packs/kenney_click_alt/standard.ogg",
+        "space": "packs/kenney_click_alt/space.ogg",
+        "delete": "packs/kenney_click_alt/delete.ogg",
+        "enter": "packs/kenney_click_alt/enter.ogg"
+      }
+    },
+    {
       "id": "kenney_switch",
       "name": "Crisp UI Switch",
       "source": "Kenney UI",
@@ -44,73 +58,31 @@
       }
     },
     {
-      "id": "clatterbox_bad_schema",
-      "name": "Bad Schema",
-      "source": "Clatterbox",
+      "id": "kenney_switch_deep",
+      "name": "Deep UI Switch",
+      "source": "Kenney UI",
       "license": "CC0 1.0",
-      "attribution": "Clatterbox (CC0)",
-      "sizeKb": 16,
+      "attribution": "Kenney UI Audio (CC0)",
+      "sizeKb": 19,
       "files": {
-        "standard": "packs/clatterbox_bad_schema/standard.ogg",
-        "space": "packs/clatterbox_bad_schema/space.ogg",
-        "delete": "packs/clatterbox_bad_schema/delete.ogg",
-        "enter": "packs/clatterbox_bad_schema/enter.ogg"
+        "standard": "packs/kenney_switch_deep/standard.ogg",
+        "space": "packs/kenney_switch_deep/space.ogg",
+        "delete": "packs/kenney_switch_deep/delete.ogg",
+        "enter": "packs/kenney_switch_deep/enter.ogg"
       }
     },
     {
-      "id": "clatterbox_bad_too_long",
-      "name": "Bad Too Long",
-      "source": "Clatterbox",
+      "id": "kenney_rollover",
+      "name": "Subtle Tick (iOS-like)",
+      "source": "Kenney UI",
       "license": "CC0 1.0",
-      "attribution": "Clatterbox (CC0)",
-      "sizeKb": 17,
+      "attribution": "Kenney UI Audio (CC0)",
+      "sizeKb": 18,
       "files": {
-        "standard": "packs/clatterbox_bad_too_long/standard.ogg",
-        "space": "packs/clatterbox_bad_too_long/space.ogg",
-        "delete": "packs/clatterbox_bad_too_long/delete.ogg",
-        "enter": "packs/clatterbox_bad_too_long/enter.ogg"
-      }
-    },
-    {
-      "id": "clatterbox_bad_traversal",
-      "name": "Bad Traversal",
-      "source": "Clatterbox",
-      "license": "CC0 1.0",
-      "attribution": "Clatterbox (CC0)",
-      "sizeKb": 16,
-      "files": {
-        "standard": "packs/clatterbox_bad_traversal/standard.ogg",
-        "space": "packs/clatterbox_bad_traversal/space.ogg",
-        "delete": "packs/clatterbox_bad_traversal/delete.ogg",
-        "enter": "packs/clatterbox_bad_traversal/enter.ogg"
-      }
-    },
-    {
-      "id": "clatterbox_valid_full",
-      "name": "Valid Full",
-      "source": "Clatterbox",
-      "license": "CC0 1.0",
-      "attribution": "Clatterbox (CC0)",
-      "sizeKb": 16,
-      "files": {
-        "standard": "packs/clatterbox_valid_full/standard.ogg",
-        "space": "packs/clatterbox_valid_full/space.ogg",
-        "delete": "packs/clatterbox_valid_full/delete.ogg",
-        "enter": "packs/clatterbox_valid_full/enter.ogg"
-      }
-    },
-    {
-      "id": "clatterbox_valid_min",
-      "name": "Valid Min",
-      "source": "Clatterbox",
-      "license": "CC0 1.0",
-      "attribution": "Clatterbox (CC0)",
-      "sizeKb": 16,
-      "files": {
-        "standard": "packs/clatterbox_valid_min/standard.ogg",
-        "space": "packs/clatterbox_valid_min/space.ogg",
-        "delete": "packs/clatterbox_valid_min/delete.ogg",
-        "enter": "packs/clatterbox_valid_min/enter.ogg"
+        "standard": "packs/kenney_rollover/standard.ogg",
+        "space": "packs/kenney_rollover/space.ogg",
+        "delete": "packs/kenney_rollover/delete.ogg",
+        "enter": "packs/kenney_rollover/enter.ogg"
       }
     },
     {
@@ -139,6 +111,160 @@
         "space": "packs/clatterbox_tactile/space.ogg",
         "delete": "packs/clatterbox_tactile/delete.ogg",
         "enter": "packs/clatterbox_tactile/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_black_abs",
+      "name": "CherryMX Black - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_black_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_black_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_black_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_black_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_black_pbt",
+      "name": "CherryMX Black - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_black_pbt/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_black_pbt/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_black_pbt/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_black_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_blue_abs",
+      "name": "CherryMX Blue - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 20,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_blue_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_blue_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_blue_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_blue_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_blue_pbt",
+      "name": "CherryMX Blue - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 20,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_blue_pbt/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_blue_pbt/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_blue_pbt/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_blue_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_brown_abs",
+      "name": "CherryMX Brown - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_brown_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_brown_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_brown_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_brown_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_brown_pbt",
+      "name": "CherryMX Brown - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_brown_pbt/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_brown_pbt/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_brown_pbt/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_brown_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_red_abs",
+      "name": "CherryMX Red - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_red_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_red_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_red_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_red_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_eg_crystal_purple",
+      "name": "EG Crystal Purple",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_eg_crystal_purple/standard.ogg",
+        "space": "packs/mechvibes_eg_crystal_purple/space.ogg",
+        "delete": "packs/mechvibes_eg_crystal_purple/delete.ogg",
+        "enter": "packs/mechvibes_eg_crystal_purple/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_eg_oreo",
+      "name": "EG Oreo",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 17,
+      "files": {
+        "standard": "packs/mechvibes_eg_oreo/standard.ogg",
+        "space": "packs/mechvibes_eg_oreo/space.ogg",
+        "delete": "packs/mechvibes_eg_oreo/delete.ogg",
+        "enter": "packs/mechvibes_eg_oreo/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_eg_oreo_classic",
+      "name": "EG Oreo Classic",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_eg_oreo_classic/standard.ogg",
+        "space": "packs/mechvibes_eg_oreo_classic/space.ogg",
+        "delete": "packs/mechvibes_eg_oreo_classic/delete.ogg",
+        "enter": "packs/mechvibes_eg_oreo_classic/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_topre_purple_hybrid_pbt",
+      "name": "Topre Purple Hybrid - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_topre_purple_hybrid_pbt/standard.ogg",
+        "space": "packs/mechvibes_topre_purple_hybrid_pbt/space.ogg",
+        "delete": "packs/mechvibes_topre_purple_hybrid_pbt/delete.ogg",
+        "enter": "packs/mechvibes_topre_purple_hybrid_pbt/enter.ogg"
       }
     }
   ]

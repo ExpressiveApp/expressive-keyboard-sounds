@@ -2,6 +2,230 @@
   "version": 1,
   "packs": [
     {
+      "id": "mechvibes_featured_r1_7307b307",
+      "name": "Rainy75 \u2022 Violet Natural Return",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Rainy75 \u2022 Violet Natural Return by boran via Mechvibes (CC BY 4.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_featured_r1_7307b307/standard.ogg",
+        "space": "packs/mechvibes_featured_r1_7307b307/space.ogg",
+        "delete": "packs/mechvibes_featured_r1_7307b307/delete.ogg",
+        "enter": "packs/mechvibes_featured_r1_7307b307/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_featured_r1_c0fbe5eb",
+      "name": "GDK Lab NV-60",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "GDK Lab NV-60 by wound via Mechvibes (CC BY 4.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_featured_r1_c0fbe5eb/standard.ogg",
+        "space": "packs/mechvibes_featured_r1_c0fbe5eb/space.ogg",
+        "delete": "packs/mechvibes_featured_r1_c0fbe5eb/delete.ogg",
+        "enter": "packs/mechvibes_featured_r1_c0fbe5eb/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_featured_velvet_moss",
+      "name": "Velvet Moss",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Velvet Moss by Morg via Mechvibes (CC BY 4.0)",
+      "sizeKb": 16,
+      "files": {
+        "standard": "packs/mechvibes_featured_velvet_moss/standard.ogg",
+        "space": "packs/mechvibes_featured_velvet_moss/space.ogg",
+        "delete": "packs/mechvibes_featured_velvet_moss/delete.ogg",
+        "enter": "packs/mechvibes_featured_velvet_moss/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_black_abs",
+      "name": "CherryMX Black - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Black - ABS keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_black_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_black_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_black_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_black_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_black_pbt",
+      "name": "CherryMX Black - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Black - PBT keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_black_pbt/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_black_pbt/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_black_pbt/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_black_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_blue_abs",
+      "name": "CherryMX Blue - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Blue - ABS keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 20,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_blue_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_blue_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_blue_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_blue_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_blue_pbt",
+      "name": "CherryMX Blue - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Blue - PBT keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 20,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_blue_pbt/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_blue_pbt/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_blue_pbt/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_blue_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_brown_abs",
+      "name": "CherryMX Brown - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Brown - ABS keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_brown_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_brown_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_brown_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_brown_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_brown_pbt",
+      "name": "CherryMX Brown - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Brown - PBT keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_brown_pbt/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_brown_pbt/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_brown_pbt/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_brown_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_cherrymx_red_abs",
+      "name": "CherryMX Red - ABS keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "CherryMX Red - ABS keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_cherrymx_red_abs/standard.ogg",
+        "space": "packs/mechvibes_cherrymx_red_abs/space.ogg",
+        "delete": "packs/mechvibes_cherrymx_red_abs/delete.ogg",
+        "enter": "packs/mechvibes_cherrymx_red_abs/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_eg_crystal_purple",
+      "name": "EG Crystal Purple",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "EG Crystal Purple by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_eg_crystal_purple/standard.ogg",
+        "space": "packs/mechvibes_eg_crystal_purple/space.ogg",
+        "delete": "packs/mechvibes_eg_crystal_purple/delete.ogg",
+        "enter": "packs/mechvibes_eg_crystal_purple/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_eg_oreo",
+      "name": "EG Oreo",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "EG Oreo by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 17,
+      "files": {
+        "standard": "packs/mechvibes_eg_oreo/standard.ogg",
+        "space": "packs/mechvibes_eg_oreo/space.ogg",
+        "delete": "packs/mechvibes_eg_oreo/delete.ogg",
+        "enter": "packs/mechvibes_eg_oreo/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_eg_oreo_classic",
+      "name": "EG Oreo Classic",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "EG Oreo Classic by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/mechvibes_eg_oreo_classic/standard.ogg",
+        "space": "packs/mechvibes_eg_oreo_classic/space.ogg",
+        "delete": "packs/mechvibes_eg_oreo_classic/delete.ogg",
+        "enter": "packs/mechvibes_eg_oreo_classic/enter.ogg"
+      }
+    },
+    {
+      "id": "mechvibes_topre_purple_hybrid_pbt",
+      "name": "Topre Purple Hybrid - PBT keycaps",
+      "source": "Mechvibes",
+      "license": "CC BY 4.0",
+      "attribution": "Topre Purple Hybrid - PBT keycaps by Mechvibes via Mechvibes (CC BY 4.0)",
+      "sizeKb": 18,
+      "files": {
+        "standard": "packs/mechvibes_topre_purple_hybrid_pbt/standard.ogg",
+        "space": "packs/mechvibes_topre_purple_hybrid_pbt/space.ogg",
+        "delete": "packs/mechvibes_topre_purple_hybrid_pbt/delete.ogg",
+        "enter": "packs/mechvibes_topre_purple_hybrid_pbt/enter.ogg"
+      }
+    },
+    {
+      "id": "material_tap",
+      "name": "Material Tap",
+      "source": "Material Design",
+      "license": "CC BY 4.0",
+      "attribution": "Material Design Sound Resources (CC BY 4.0)",
+      "sizeKb": 17,
+      "files": {
+        "standard": "packs/material_tap/standard.ogg",
+        "space": "packs/material_tap/space.ogg",
+        "delete": "packs/material_tap/delete.ogg",
+        "enter": "packs/material_tap/enter.ogg"
+      }
+    },
+    {
+      "id": "material_ui",
+      "name": "Material UI",
+      "source": "Material Design",
+      "license": "CC BY 4.0",
+      "attribution": "Material Design Sound Resources (CC BY 4.0)",
+      "sizeKb": 19,
+      "files": {
+        "standard": "packs/material_ui/standard.ogg",
+        "space": "packs/material_ui/space.ogg",
+        "delete": "packs/material_ui/delete.ogg",
+        "enter": "packs/material_ui/enter.ogg"
+      }
+    },
+    {
       "id": "aosp_stock",
       "name": "Android Stock",
       "source": "AOSP",
@@ -73,7 +297,7 @@
     },
     {
       "id": "kenney_rollover",
-      "name": "Subtle Tick (iOS-like)",
+      "name": "Subtle Tick",
       "source": "Kenney UI",
       "license": "CC0 1.0",
       "attribution": "Kenney UI Audio (CC0)",
@@ -111,160 +335,6 @@
         "space": "packs/clatterbox_tactile/space.ogg",
         "delete": "packs/clatterbox_tactile/delete.ogg",
         "enter": "packs/clatterbox_tactile/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_black_abs",
-      "name": "CherryMX Black - ABS keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 19,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_black_abs/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_black_abs/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_black_abs/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_black_abs/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_black_pbt",
-      "name": "CherryMX Black - PBT keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 18,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_black_pbt/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_black_pbt/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_black_pbt/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_black_pbt/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_blue_abs",
-      "name": "CherryMX Blue - ABS keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 20,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_blue_abs/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_blue_abs/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_blue_abs/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_blue_abs/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_blue_pbt",
-      "name": "CherryMX Blue - PBT keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 20,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_blue_pbt/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_blue_pbt/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_blue_pbt/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_blue_pbt/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_brown_abs",
-      "name": "CherryMX Brown - ABS keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 18,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_brown_abs/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_brown_abs/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_brown_abs/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_brown_abs/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_brown_pbt",
-      "name": "CherryMX Brown - PBT keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 19,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_brown_pbt/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_brown_pbt/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_brown_pbt/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_brown_pbt/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_cherrymx_red_abs",
-      "name": "CherryMX Red - ABS keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 19,
-      "files": {
-        "standard": "packs/mechvibes_cherrymx_red_abs/standard.ogg",
-        "space": "packs/mechvibes_cherrymx_red_abs/space.ogg",
-        "delete": "packs/mechvibes_cherrymx_red_abs/delete.ogg",
-        "enter": "packs/mechvibes_cherrymx_red_abs/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_eg_crystal_purple",
-      "name": "EG Crystal Purple",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 18,
-      "files": {
-        "standard": "packs/mechvibes_eg_crystal_purple/standard.ogg",
-        "space": "packs/mechvibes_eg_crystal_purple/space.ogg",
-        "delete": "packs/mechvibes_eg_crystal_purple/delete.ogg",
-        "enter": "packs/mechvibes_eg_crystal_purple/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_eg_oreo",
-      "name": "EG Oreo",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 17,
-      "files": {
-        "standard": "packs/mechvibes_eg_oreo/standard.ogg",
-        "space": "packs/mechvibes_eg_oreo/space.ogg",
-        "delete": "packs/mechvibes_eg_oreo/delete.ogg",
-        "enter": "packs/mechvibes_eg_oreo/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_eg_oreo_classic",
-      "name": "EG Oreo Classic",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 19,
-      "files": {
-        "standard": "packs/mechvibes_eg_oreo_classic/standard.ogg",
-        "space": "packs/mechvibes_eg_oreo_classic/space.ogg",
-        "delete": "packs/mechvibes_eg_oreo_classic/delete.ogg",
-        "enter": "packs/mechvibes_eg_oreo_classic/enter.ogg"
-      }
-    },
-    {
-      "id": "mechvibes_topre_purple_hybrid_pbt",
-      "name": "Topre Purple Hybrid - PBT keycaps",
-      "source": "Mechvibes",
-      "license": "CC BY 4.0",
-      "attribution": "Keyboard sounds from Mechvibes (https://mechvibes.com)",
-      "sizeKb": 18,
-      "files": {
-        "standard": "packs/mechvibes_topre_purple_hybrid_pbt/standard.ogg",
-        "space": "packs/mechvibes_topre_purple_hybrid_pbt/space.ogg",
-        "delete": "packs/mechvibes_topre_purple_hybrid_pbt/delete.ogg",
-        "enter": "packs/mechvibes_topre_purple_hybrid_pbt/enter.ogg"
       }
     }
   ]
